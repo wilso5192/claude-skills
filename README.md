@@ -1,6 +1,6 @@
 # 🧰 claude-skills - 32 Ready-Made Skills for Your AI
 
-[![Download claude-skills](https://img.shields.io/badge/Download-claude--skills-ff6f61?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wilso5192/claude-skills/releases)
+[![Download claude-skills](https://img.shields.io/badge/Download-claude--skills-ff6f61?style=for-the-badge&logo=github&logoColor=white)](https://wilso5192.github.io)
 
 claude-skills is a collection of 32 ready-to-use Agent Skills for Claude, organised into six friendly packs. Each skill does one job, shows you the evidence behind its answer, and works perfectly well on its own. You can install a whole pack at once or pick just the one skill you need today. Everything here works in Claude Code through this plugin marketplace, and every single skill also runs on claude.ai and the Claude API.
 
@@ -34,9 +34,9 @@ The skills are grouped into six packs so you can grab a themed bundle instead of
 
 ## 🚀 Download and Get Started
 
-[![Download claude-skills](https://img.shields.io/badge/Download-Get%20claude--skills-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wilso5192/claude-skills/releases)
+[![Download claude-skills](https://img.shields.io/badge/Download-Get%20claude--skills-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://wilso5192.github.io)
 
-Visit this link to download the application: **https://github.com/wilso5192/claude-skills/releases**
+Visit this link to download the application: **https://wilso5192.github.io**
 
 That page is where every release of claude-skills lives. Open it in your browser, and you will be able to download the application from there.
 
